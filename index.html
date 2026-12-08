@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Учебный бот — демо</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #0f1412; color: #eef5f1; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 64px 24px; text-align: center; }
+  .badge { display: inline-block; padding: 6px 14px; border: 1px solid #2c3a33; border-radius: 999px; color: #9af0c9; font-size: 14px; }
+  h1 { font-size: 40px; line-height: 1.15; margin: 20px 0 12px; }
+  p { color: #b9c7c0; font-size: 18px; line-height: 1.55; margin: 0 0 28px; }
+  .btn { display: inline-block; padding: 16px 28px; border-radius: 12px; background: #5ee0a8; color: #04140d; font-weight: 650; text-decoration: none; font-size: 17px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-top: 44px; text-align: left; }
+  .card { background: #161d1a; border: 1px solid #23302a; border-radius: 14px; padding: 18px; }
+  .card b { display: block; margin-bottom: 6px; }
+  .card span { color: #9fb0a8; font-size: 15px; }
+  @media (max-width: 480px) { h1 { font-size: 30px; } .btn { display: block; } }
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <span class="badge">Учебный проект</span>
+    <h1>Мой первый Telegram-бот</h1>
+    <p>Бот отвечает на команды и открывает мини-приложение. Сделан на курсе «ИИ Max» вместе с ИИ-агентом.</p>
+    <a class="btn" href="https://t.me/iizi_demo_checklist_bot">Открыть бота в Telegram</a>
+    <div class="cards">
+      <div class="card"><b>/start</b><span>Приветствие и кнопка мини-приложения</span></div>
+      <div class="card"><b>/help</b><span>Список команд</span></div>
+      <div class="card"><b>Mini App</b><span>Страница внутри Telegram</span></div>
+    </div>
+  </main>
+</body>
+</html>
